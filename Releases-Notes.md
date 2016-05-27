@@ -1,4 +1,4 @@
-# Release Notes for FITS Service
+# FITS Service Release Notes
 
 ## Version 1.1.2 (--/--/--)
 - Removed duplication of JAR files that were put into the WAR's WEB-INF/lib directory by build.xml.
