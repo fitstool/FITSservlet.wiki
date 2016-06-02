@@ -1,6 +1,6 @@
 # FITS Service Release Notes
 
-## Version 1.1.2 (--/--/--)
+## Version 1.1.2 (TBD)
 - Removed duplication of JAR files that were put into the WAR's WEB-INF/lib directory by build.xml.
 
 ## Version 1.1.1 (4/18/16)
