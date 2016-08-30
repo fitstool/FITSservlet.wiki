@@ -4,6 +4,7 @@
 - Update licensing at top of source files for consistency across FITS project.
 - Update build for better access to fits.jar via either environment variable setting or fallback setting.
 - Removed duplication of JAR files that were put into the WAR's WEB-INF/lib directory by build.xml.
+- Error responses (HTTP 400, 500, etc.) are now returned as XML.
 
 ## Version 1.1.1 (4/18/16)
 - Updated documentation.
