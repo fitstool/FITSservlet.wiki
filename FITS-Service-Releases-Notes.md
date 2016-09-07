@@ -4,7 +4,7 @@
 - Error responses (HTTP 400, 500, etc.) are now returned as XML instead of plain text.
 - Allow a 0-length file as valid input; valid XML will be returned rather than a HTTP 400 code.
 - Exception stack traces now sent to log file. (Previously only the exception message was logged.)
-- Externalize servlet configuration values to configuration file.
+- Externalize servlet configuration values to a properties file. (See the [README](https://github.com/harvard-lts/FITSservlet#add-entries-to-catalinaproperties) section on pointing to this file from catalina.properties for more information.)
 - Fix mistake in 'curl' example in README file.
 
 ## Version 1.1.2 (6/10/16)
