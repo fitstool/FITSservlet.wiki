@@ -3,13 +3,14 @@
 ## Version 1.1.3 (TBD)
 - Error responses (HTTP 400, 500, etc.) are now returned as XML instead of plain text.
 - Allow a 0-length file as valid input; valid XML will be returned rather than a HTTP 400 code.
+- Exception stack traces now sent to log file. (Previously only the exception message was logged.)
+- Externalize servlet configuration values to configuration file.
+- Fix mistake in 'curl' example in README file.
 
 ## Version 1.1.2 (6/10/16)
 - Update licensing at top of source files for consistency across FITS project.
 - Update build for better access to fits.jar via either environment variable setting or fallback setting.
 - Removed duplication of JAR files that were put into the WAR's WEB-INF/lib directory by build.xml.
-- Error responses (HTTP 400, 500, etc.) are now returned as XML instead of plain text.
-- Allow a 0-length file as valid input; valid XML will be returned rather than a HTTP 400 code.
 
 ## Version 1.1.1 (4/18/16)
 - Updated documentation.
