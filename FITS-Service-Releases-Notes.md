@@ -5,6 +5,7 @@
 - Update build for better access to fits.jar via either environment variable setting or fallback setting.
 - Removed duplication of JAR files that were put into the WAR's WEB-INF/lib directory by build.xml.
 - Error responses (HTTP 400, 500, etc.) are now returned as XML.
+- Allow a 0-length file as valid input; valid XML will be returned rather than a HTTP 400 code.
 
 ## Version 1.1.1 (4/18/16)
 - Updated documentation.
