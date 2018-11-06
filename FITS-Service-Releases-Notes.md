@@ -1,5 +1,9 @@
 # FITS Service Release Notes
 
+## Version 1.2.0 (TBD)
+- Converted the project to a Maven build.
+- Add a request parameter allowing "standard output" metadata to be suppressed. That is, the default result returned is as though running FITS with the -xc flag. Appending the request parameter `includeStandardOutput=false` to the FITS Service web application URL is the equivalent to not using the -xc flag.
+
 ## Version 1.1.3 (9/13/16)
 - Error responses (HTTP 400, 500, etc.) are now returned as XML instead of plain text.
 - Allow a 0-length file as valid input; valid XML will be returned rather than a HTTP 400 code.
