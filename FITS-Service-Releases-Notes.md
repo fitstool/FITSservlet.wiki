@@ -1,6 +1,6 @@
 # FITS Service Release Notes
 
-## Version 1.2.0 (TBD)
+## Version 1.2.0 (11/7/2018)
 - Converted the project to a Maven build.
 - Add a request parameter allowing "standard output" metadata to be suppressed. That is, the default result returned is as though running FITS with the -xc flag. Appending the request parameter `includeStandardOutput=false` to the FITS Service web application URL is the equivalent to not using the -xc flag.
 
